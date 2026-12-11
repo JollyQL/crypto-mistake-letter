@@ -15,7 +15,8 @@ LETTER = (
     "it, and size it so being wrong is survivable. That's the whole lesson. "
     "You're still here and still curious, and that matters more than one "
     "bad trade. Someday we'll laugh about this tuition — just not tonight. "
-    "Tonight, close the app and eat something warm."
+    "Tonight, close the app, drink some water, and eat something warm. "
+    "I'm in your corner for the next, slower decision."
 )
 
 
